@@ -1,5 +1,5 @@
 # Simulador del crédito hipotecario en Colombia
-
+Link: https://dannygetcode.github.io/simulador-hipotecario/
 Simulador web interactivo del modelo Logit de la monografía **«Determinantes del financiamiento de vivienda en Bogotá y algunas cabeceras departamentales de Colombia, 2019-2024»**, de Daniel Fernando Barragán Chía (Universidad Pedagógica y Tecnológica de Colombia, UPTC).
 
 Se mueven las características de un hogar (edad e ingreso del jefe, educación, formalidad laboral, territorio y año) y una escena 3D muestra cómo cambia la probabilidad estimada de tener un crédito hipotecario activo: con probabilidad baja la casa aparece como un plano con reja (racionamiento de crédito); al subir, se construye y la familia llega a la puerta.
